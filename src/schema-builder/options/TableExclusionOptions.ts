@@ -15,4 +15,6 @@ export interface TableExclusionOptions {
      * Exclusion expression.
      */
     expression?: string
+
+    deferrable?: string
 }

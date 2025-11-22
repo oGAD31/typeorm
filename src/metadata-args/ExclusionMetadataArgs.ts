@@ -1,3 +1,5 @@
+import { DeferrableType } from "../metadata/types/DeferrableType"
+
 /**
  * Arguments for ExclusionMetadata class.
  */
@@ -16,4 +18,6 @@ export interface ExclusionMetadataArgs {
      * Exclusion expression.
      */
     expression: string
+
+    deferrable?: DeferrableType
 }
